@@ -78,8 +78,13 @@ Attention de bien choisir partition ext4 pour éviter les soucis avec les liens 
 
 # Activation des GPIO
 
+https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/master/components/gpio_control
 
+cd components/gpio_control/
+sudo ./install.sh
 
+Puis câbler avec ça :
+https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#pin-numbering-on-the-rpi
 
 
 
