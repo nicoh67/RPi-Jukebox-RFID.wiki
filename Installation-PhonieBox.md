@@ -88,7 +88,12 @@ sudo ./install.sh
 Puis câbler avec ça :
 https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#pin-numbering-on-the-rpi
 
-
+* NOIR  : Volume Down GPIO6 (PIN31) and GND
+* ROUGE : Volume Up GPIO5 (PIN29) and GND
+* JAUNE : Play/Pause/Halt (or how you call it) GPIO27 (PIN13) and GND
+* VERT  : Next GPIO23 (PIN16) and GND
+* BLEU  : Previous GPIO22 (PIN15) and GND
+* Shutdown (you need to hold button for 2 secs for shutdown) GPIO3 (PIN5) and GND
 
 
 
