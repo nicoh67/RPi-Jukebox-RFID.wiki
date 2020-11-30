@@ -49,9 +49,11 @@ defaults.ctl.card 0
 defaults.pcm.card 0
 ~~~
 par (dans le cas de carte son USB)
+ATTENTION ! Si l'HDMI est branché, il est positionné en 0,
+cela décale l'index de l'USB à 2 (donc si l'HDMI est branché, 1=headphones et 2=USB).
 ~~~
-defaults.ctl.card 2
-defaults.pcm.card 2
+defaults.ctl.card 1
+defaults.pcm.card 1
 ~~~
 
 
@@ -59,12 +61,12 @@ Modifier `sudo vi ~/.asoundrc` pour changer
 ~~~
 pcm.!default {
     type hw
-    card 2
+    card 1
 }
 
 ctl.!default {
     type hw
-    card 2
+    card 1
 }
 ~~~
 
