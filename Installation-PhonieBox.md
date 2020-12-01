@@ -12,16 +12,22 @@ https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#one-line-insta
 ## `raspi-config`
 - choisir la localisation (fr_FR.UTF-8)
 - Localisation Europe/Paris
+- Choisir clavier French (si besoin de connexion directe)
 - Activer SSH
 - Boot -> choisir Console Autologin - Text console
-- Configurer Wifi
+- Configurer Wifi (entrer SSID & passphrase)
 
 ## Configurer le WiFi
 https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#configure-the-wifi
+
+Si Power Managment On (mais visiblement Off par défaut)
+
 `sudo iwconfig wlan0 power off`
 
 
 ## IP statique pour le Pi ?
+Pas besoin chez moi, DHCP avec réservation adresse MAC, mais si besoin :
+
 https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#set-a-static-ip-address-for-your-rpi
 
 ## Samba ? Si nécessaire, SSH peut suffire
