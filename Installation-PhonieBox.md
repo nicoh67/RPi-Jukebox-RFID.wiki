@@ -10,9 +10,11 @@ Mettre la carte SD dans le Raspberry et booter.
 https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#one-line-install-command
 
 ## `raspi-config`
-- choisir la localisation (FR)
+- choisir la localisation (fr_FR.UTF-8)
+- Localisation Europe/Paris
 - Activer SSH
 - Boot -> choisir Console Autologin - Text console
+- Configurer Wifi
 
 ## Configurer le WiFi
 https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#configure-the-wifi
