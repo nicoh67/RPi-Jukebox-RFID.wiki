@@ -7,7 +7,7 @@ Installer sur une carte SD l'OS "Raspberry Pi OS Lite"
 
 Mettre la carte SD dans le Raspberry et booter.
 
-https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#install-raspbian-on-your-rpi
+https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#one-line-install-command
 
 ## `raspi-config`
 - choisir la localisation (FR)
@@ -16,6 +16,8 @@ https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#install-raspbi
 
 ## Configurer le WiFi
 https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#configure-the-wifi
+`sudo iwconfig wlan0 power off`
+
 
 ## IP statique pour le Pi ?
 https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#set-a-static-ip-address-for-your-rpi
