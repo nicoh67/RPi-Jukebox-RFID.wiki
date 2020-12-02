@@ -96,6 +96,8 @@ https://github.com/MiczFlor/RPi-Jukebox-RFID/tree/master/components/gpio_control
 Puis câbler avec ça :
 https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#pin-numbering-on-the-rpi
 
+![](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/img/GPIO-pin-numbering.png)
+
 * NOIR  : Volume Down GPIO6 (PIN31) and GND
 * ROUGE : Volume Up GPIO5 (PIN29) and GND
 * JAUNE : Play/Pause/Halt (or how you call it) GPIO27 (PIN13) and GND
