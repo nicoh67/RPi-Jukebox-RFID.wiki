@@ -66,7 +66,6 @@ defaults.ctl.card 1
 defaults.pcm.card 1
 ~~~
 
-
 Modifier `sudo vi ~/.asoundrc` pour changer
 ~~~
 pcm.!default {
@@ -79,6 +78,9 @@ ctl.!default {
     card 1
 }
 ~~~
+
+Si cela ne fonctionne pas, aller dans les Settings de PhonieBox > "External Devices & Interfaces" > "Select volume manager" et choisir "amixer".
+
 
 
 # Protéger l'OS de la carte SD en lecture seule
