@@ -103,3 +103,15 @@ https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#pi
 * BLEU  : Previous GPIO22 (PIN15) and GND
 * Shutdown (you need to hold button for 2 secs for shutdown) GPIO3 (PIN5) and GND
 
+
+# Activation du RFID-read (RC522)
+
+Le plus simple est de l'avoir déjà connecté, en suivant les consignes de cette page :
+
+https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Wiring_for_RC522_card_reader
+
+(ou celle-ci, plus simple) : https://raspberry-pi.fr/rfid-raspberry-pi/
+
+Si vous avez connecté par la suite, il faut :
+* Lancer le script `/home/pi/RPi-Jukebox-RFID/components/rfid-reader/RC522/setup_rc522.sh` (lui donner les droits d'exécution si ça ne marche pas)
+* Lancer `/home/pi/RPi-Jukebox-RFID/scripts/daemon_rfid_reader.py` et passer une carte RFID pour tester :)
