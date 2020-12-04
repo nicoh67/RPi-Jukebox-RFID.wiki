@@ -116,7 +116,10 @@ http://theatticlight.net/posts/Reading-a-Rotary-Encoder-from-a-Raspberry-Pi/
 
 Ecriture du script python (nécessite WiringPi) :
 
-`sudo apt install wiringpi`
+~~~
+python -m pip install wiringpi
+~~~
+
 
 
 
