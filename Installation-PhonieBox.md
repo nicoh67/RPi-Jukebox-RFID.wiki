@@ -106,6 +106,21 @@ https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#pi
 * Shutdown (you need to hold button for 2 secs for shutdown) GPIO3 (PIN5) and GND
 
 
+## Utiliser un potentiomètre simple pour régler le volume (non inclus dans PhonieBox)
+
+Brancher le potentiomètre en suivant ce tuto :
+
+http://theatticlight.net/posts/Reading-a-Rotary-Encoder-from-a-Raspberry-Pi/
+
+![](http://theatticlight.net/images/rotary_encoder_raspi.png)
+
+Ecriture du script python (nécessite WiringPi) :
+
+`sudo apt install WiringPi`
+
+
+
+
 # Activation du RFID-read (RC522)
 
 Le plus simple est de l'avoir déjà connecté, en suivant les consignes de cette page :
