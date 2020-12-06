@@ -53,6 +53,8 @@ https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/INSTALL-stretch#file-upload-vi
 # Configurer la carte son
 https://raspberrypi.stackexchange.com/questions/39928/unable-to-set-default-input-and-output-audio-device-on-raspberry-jessie
 
+https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Troubleshooting-FAQ#audio-is-not-working
+
 Modifier `sudo vi /usr/share/alsa/alsa.conf` pour changer
 ~~~
 defaults.ctl.card 0
@@ -66,7 +68,7 @@ defaults.ctl.card 1
 defaults.pcm.card 1
 ~~~
 
-Modifier `sudo vi ~/.asoundrc` pour changer
+Modifier `sudo vi ~/.asoundrc` et `sudo vi /etc/asound.conf` pour changer
 ~~~
 pcm.!default {
     type hw
@@ -79,8 +81,11 @@ ctl.!default {
 }
 ~~~
 
+Pour pouvoir gérer le volume avec mpd, il faut aussi
+
 Si cela ne fonctionne pas, aller dans les Settings de PhonieBox > "External Devices & Interfaces" > "Select volume manager" et choisir "amixer".
 
+`$ sudo reboot`
 
 
 # Protéger l'OS de la carte SD en lecture seule
