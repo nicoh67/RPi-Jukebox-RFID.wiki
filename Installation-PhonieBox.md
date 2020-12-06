@@ -108,18 +108,10 @@ https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#pi
 
 ## Utiliser un potentiomètre simple pour régler le volume (non inclus dans PhonieBox)
 
-Brancher le potentiomètre en suivant ce tuto :
+Besoin de faire un montage et un script Python expliqués ici :
+http://razzpisampler.oreilly.com/ch08.html
 
-http://theatticlight.net/posts/Reading-a-Rotary-Encoder-from-a-Raspberry-Pi/
-
-![](http://theatticlight.net/images/rotary_encoder_raspi.png)
-
-Ecriture du script python (nécessite WiringPi) :
-
-~~~
-python -m pip install wiringpi
-~~~
-
+![](http://razzpisampler.oreilly.com/images/rpck_1201.png)
 
 
 
