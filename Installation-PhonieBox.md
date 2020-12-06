@@ -81,9 +81,9 @@ ctl.!default {
 }
 ~~~
 
-Pour pouvoir gérer le volume avec mpd, il faut aussi
-
 Si cela ne fonctionne pas, aller dans les Settings de PhonieBox > "External Devices & Interfaces" > "Select volume manager" et choisir "amixer".
+
+Atention, avec 'amixer', il semble qu'un backup pose problème. Essayer plutôt avec mpd.
 
 `$ sudo reboot`
 
