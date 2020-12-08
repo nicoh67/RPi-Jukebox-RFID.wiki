@@ -140,4 +140,18 @@ Pour éteindre la lumière LED Power du Raspberry au démarrage, vous pouvez ajo
 
 `echo 0 | sudo tee /sys/class/leds/led1/brightness`
 
-Pas encore trouvé comment éteindre la LED du RC522
+Pas encore trouvé comment éteindre la LED du RC522 (possibilité avec Soft-power mode ?? https://forum.arduino.cc/index.php?topic=406061.0)
+
+
+
+# Backup de carte SD
+
+Sous Windows, en utilisant [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/) pour la sauvegarde dans un fichier .img.
+
+**ATTENTION !** Il est vivement conseillé de bien vérifier après une sauvegarde qu'elle a bien fonctionné en la restaurant sur une autre carte SD et en testant dans le Raspberry (il m'a fallu 3 tentatives avant d'avoir une image qui fonctionne bien).
+
+## Restauration de la sauvegarde
+* Insérer la nouvelle carte SD
+* Pour être sûr, formatter avec [SD Card Formatter](https://www.sdcard.org/downloads/formatter/)
+* Utiliser Win32DiskImager en faisant écrire, à partir du fichier .img créé par la sauvegarde.
+
