@@ -145,6 +145,7 @@ Pas encore trouvé comment éteindre la LED du RC522 (possibilité avec Soft-pow
 
 
 # Backup de carte SD
+Comme la carte SD peut souffrir d'extinctions brutales du Raspberry, il est vivement conseillé de la sauvegarder.
 
 Sous Windows, en utilisant [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/) pour la sauvegarde dans un fichier .img.
 
@@ -155,3 +156,5 @@ Sous Windows, en utilisant [Win32DiskImager](https://sourceforge.net/projects/wi
 * Pour être sûr, formatter avec [SD Card Formatter](https://www.sdcard.org/downloads/formatter/)
 * Utiliser Win32DiskImager en faisant écrire, à partir du fichier .img créé par la sauvegarde.
 
+## Sauvegarde programmée
+En cours de préparation : Sauvegarde par le réseau ou sur clé USB des settings et du dossier audiofolders, et possibilité de restauration rapide.
