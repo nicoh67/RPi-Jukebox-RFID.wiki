@@ -132,3 +132,12 @@ https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Wiring_for_RC522_card_reader
 Si vous avez connecté par la suite, il faut :
 * Lancer le script `/home/pi/RPi-Jukebox-RFID/components/rfid-reader/RC522/setup_rc522.sh` (lui donner les droits d'exécution si ça ne marche pas)
 * Lancer `/home/pi/RPi-Jukebox-RFID/scripts/daemon_rfid_reader.py` et passer une carte RFID pour tester :)
+
+
+# Optimisations de consommation d'énergie
+
+Pour éteindre la lumière LED Power du Raspberry au démarrage, vous pouvez ajouter cette ligne de code dans ~/.bashrc :
+
+`echo 0 | sudo tee /sys/class/leds/led1/brightness`
+
+Pas encore trouvé comment éteindre la LED du RC522
