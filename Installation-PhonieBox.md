@@ -134,6 +134,11 @@ Si vous avez connecté par la suite, il faut :
 * Lancer `/home/pi/RPi-Jukebox-RFID/scripts/daemon_rfid_reader.py` et passer une carte RFID pour tester :)
 
 
+# Bouton On/Off
+Utiliser le Pomoroni On/Off Shim ?
+
+https://www.youtube.com/watch?v=9S8yvfvFSNg
+
 # Optimisations de consommation d'énergie
 
 Pour éteindre la lumière LED Power du Raspberry au démarrage, vous pouvez ajouter cette ligne de code dans ~/.bashrc :
