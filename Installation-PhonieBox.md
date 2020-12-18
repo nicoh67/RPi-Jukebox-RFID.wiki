@@ -159,6 +159,8 @@ Sous Windows, en utilisant [Win32DiskImager](https://sourceforge.net/projects/wi
 ## Restauration de la sauvegarde
 * Insérer la nouvelle carte SD
 * Pour être sûr, formatter avec [SD Card Formatter](https://www.sdcard.org/downloads/formatter/)
+* Pour être sûr, utiliser Raspberry Pi Imager avec l'image "Raspberry Pi OS Lite (32-bit)
+* Ressortez la carte SD, et remettez-là dans le lecteur du PC
 * Utiliser Win32DiskImager en faisant écrire, à partir du fichier .img créé par la sauvegarde.
 
 ## Sauvegarde programmée
