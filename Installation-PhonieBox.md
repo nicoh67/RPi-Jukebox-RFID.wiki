@@ -103,12 +103,12 @@ https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Using-GPIO-hardware-buttons#pi
 
 ![](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/img/GPIO-pin-numbering.png)
 
-* NOIR  : Volume Down GPIO6 (PIN31) and GND
-* ROUGE : Volume Up GPIO5 (PIN29) and GND
-* JAUNE : Play/Pause/Halt (or how you call it) GPIO27 (PIN13) and GND
+* Rotary Encoder : Volume Up/Down GPIO5/GPIO6 (PIN29/PIN31) and GND, GPIO12 (PIN36) pour le Switch
+* ROUGE : Play/Pause/Halt (or how you call it) GPIO27 (PIN13) and GND
 * VERT  : Next GPIO23 (PIN16) and GND
-* BLEU  : Previous GPIO22 (PIN15) and GND
-* Shutdown (you need to hold button for 2 secs for shutdown) GPIO3 (PIN5) and GND
+* JAUNE : Previous GPIO22 (PIN15) and GND
+* BLEU : Zzz (mise en veille dans 15 minutes) GPIO19 (PIN35) and GND
+* NOIR : Shutdown (Appui 2 secs) GPIO3 (PIN5) and GND (Pimoroni On/Off Shim)
 
 
 ## Utiliser un potentiomètre simple pour régler le volume (non inclus dans PhonieBox)
