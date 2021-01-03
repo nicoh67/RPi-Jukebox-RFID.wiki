@@ -91,13 +91,13 @@ Atention, avec 'amixer', il semble qu'un backup pose problème. Essayer plutôt 
 
 https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Bluetooth
 
-`sudo vi /etc/asound.conf`
+Attention par contre à modifier le fichier `sudo vi /etc/asound.conf` comme suit  (et non comme indiqué sur la page) :
 ```
 pcm.btsam {
     type plug
     slave.pcm {
         type bluealsa
-        service "org.bluealsa"
+**        service "org.bluealsa"**
         #interface "hci0"
         device "A8:E2:C1:5F:05:48"
         profile "a2dp"
