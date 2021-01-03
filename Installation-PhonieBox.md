@@ -87,6 +87,31 @@ Atention, avec 'amixer', il semble qu'un backup pose problème. Essayer plutôt 
 
 `$ sudo reboot`
 
+## Son par bluetooth
+
+https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/Bluetooth
+
+`sudo vi /etc/asound.conf`
+```
+pcm.btsam {
+    type plug
+    slave.pcm {
+        type bluealsa
+        service "org.bluealsa"
+        #interface "hci0"
+        device "A8:E2:C1:5F:05:48"
+        profile "a2dp"
+        delay -20000
+    }
+    hint {
+        show on
+        description "Salle à manger"
+    }
+}
+```
+
+
+
 
 # Protéger l'OS de la carte SD en lecture seule
 Pour éviter des problèmes de plantage de coupure alimentation.
